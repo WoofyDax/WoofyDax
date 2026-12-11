@@ -21,14 +21,22 @@ A motion-triggered 360° wildlife camera: three cameras, a Raspberry Pi 4, custo
 ### [Automated Thermoelectric Test Suite](https://github.com/WoofyDax/Automated-Thermoelectric)
 Web dashboard and automated temperature sweeps for a TestEquity thermoelectric chamber, over RS-232 Modbus from a Raspberry Pi.
 
+<a href="https://github.com/WoofyDax/Automated-Thermoelectric"><img src="images/thermoelectric.png" width="360" alt="Dashboard, shown with no chamber connected"></a>
+
 ### [3DUX](https://github.com/WoofyDax/3dux)
 Turns your browser into a window into a 3D box, using webcam head and hand tracking with Three.js and MediaPipe.
+
+<a href="https://github.com/WoofyDax/3dux"><img src="images/3dux.svg" width="360" alt="3DUX concept illustration"></a>
 
 ### [Pusher Mini Whoop](https://github.com/WoofyDax/PusherMiniWhoop)
 3D files and assembly for a pusher-style FPV mini whoop.
 
+<a href="https://github.com/WoofyDax/PusherMiniWhoop"><img src="https://raw.githubusercontent.com/WoofyDax/PusherMiniWhoop/HEAD/images/drone.jpg" width="360" alt="3D-printed mini whoop held in one hand"></a>
+
 ### [GadWork](https://github.com/WoofyDax/GadWork)
 Network core and onboarding API for Pylora, a community-run CBRS cellular network concept.
+
+<a href="https://github.com/WoofyDax/GadWork"><img src="images/gadwork.svg" width="360" alt="Pylora network design diagram"></a>
 
 ## Also tinkering with
 Prediction-market bot experiments in Python ([order-flow bot](https://github.com/WoofyDax/Polymarket)) and web front ends.
