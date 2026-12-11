@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150" role="img" aria-label="Dax. Building hardware and software.">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .name { font-size: 34px; font-weight: 700; fill: #e6edf3; }
+    .line { font-size: 18px; fill: #7ee787; opacity: 0; animation: cycle 12s infinite; }
+    .b { animation-delay: 4s; }
+    .c { animation-delay: 8s; }
+    .cursor { fill: #7ee787; animation: blink 1s steps(1) infinite; }
+    .trace { fill: none; stroke: #58a6ff; stroke-width: 2; stroke-dasharray: 60 540; animation: run 4s linear infinite; }
+    .track { fill: none; stroke: #30363d; stroke-width: 2; }
+    @keyframes cycle { 0% { opacity: 0 } 3%, 30% { opacity: 1 } 33%, 100% { opacity: 0 } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes run { from { stroke-dashoffset: 600 } to { stroke-dashoffset: 0 } }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .cursor, .trace { animation: none; }
+      .a { opacity: 1; }
+    }
+  </style>
+  <rect width="800" height="150" rx="12" fill="#0d1117"/>
+  <text class="name" x="32" y="58">Hi, I'm Dax</text>
+  <rect class="cursor" x="266" y="32" width="14" height="30"/>
+  <text class="line a" x="32" y="96">&gt; building cameras that watch wildlife</text>
+  <text class="line b" x="32" y="96">&gt; printing and flying small drones</text>
+  <text class="line c" x="32" y="96">&gt; automating lab hardware</text>
+  <path class="track" d="M32 124 H300 L320 112 H480 L500 132 H620"/>
+  <path class="trace" d="M32 124 H300 L320 112 H480 L500 132 H620"/>
+  <circle cx="620" cy="132" r="4" fill="#58a6ff"/>
+</svg>
